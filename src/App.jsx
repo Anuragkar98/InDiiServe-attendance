@@ -134,7 +134,7 @@ function InDiiServeLogo({
         alt="InDiiServe"
         onError={() => setImgMissing(true)}
         className={`w-auto object-contain select-none ${
-          compact ? "h-10" : "h-11"
+          compact ? "h-11" : "h-12"
         }`}
       />
     ) : (
@@ -186,10 +186,10 @@ const HR_HANDBOOK_DOCS = [
         bullets: [
           "All employees (full-time, part-time, contract, interns)",
           "Workplace interactions including:",
-          "Office premises",
-          "Client locations",
-          "Work-related travel",
-          "Virtual/online work environments",
+          "- Office premises",
+          "- Client locations",
+          "- Work-related travel",
+          "- Virtual/online work environments",
         ],
       },
       {
@@ -228,12 +228,12 @@ const HR_HANDBOOK_DOCS = [
         bullets: [
           "Complaints should ideally be made within 3 months of the incident",
           "Complaints can be submitted via:",
-          "Email",
-          "Written application",
+          "- Email",
+          "- Written application",
           "The organization ensures:",
-          "Confidentiality",
-          "Fair and unbiased investigation",
-          "Protection against retaliation",
+          "- Confidentiality",
+          "- Fair and unbiased investigation",
+          "- Protection against retaliation",
         ],
       },
       {
@@ -291,7 +291,7 @@ const HR_HANDBOOK_DOCS = [
   },
   {
     id: "leave-attendance",
-    title: "Leave & Attendance Policy — Indiiserve",
+    title: "Leave & Attendance Policy",
     badge: "Monthly Accrual & Comp Off",
     cardBg:
       "from-indigo-600 to-violet-600 text-white border-indigo-700 shadow-md shadow-indigo-500/20",
@@ -305,7 +305,7 @@ const HR_HANDBOOK_DOCS = [
       {
         heading: "1. Purpose",
         paragraphs: [
-          "The purpose of this policy is to provide a structured framework for employee leave entitlements while ensuring business continuity and employee well-being.",
+          "The purpose of this policy is to provide a structured framework for employee leave entitlements while ensuring business continuity and employee well-being. It aims to promote employee well-being, work-life balance, and fairness by clearly defining leave entitlements, processes, and guidelines. This policy outlines the various types of leave available to employees, including paid leave, sick leave, statutory leaves, and special leaves, along with their eligibility, approval process, and usage guidelines. It ensures transparency, consistency, and compliance with applicable labor laws, while supporting employees in managing personal, health, and family responsibilities.",
         ],
       },
       {
@@ -315,43 +315,242 @@ const HR_HANDBOOK_DOCS = [
         ],
       },
       {
-        heading: "3. Monthly Earned Leave Accrual & Types of Leave",
+        heading: "3. Types of Leave — 3.1 Paid Leave (Privilege Leave / Earned Leave)",
         paragraphs: [
-          "After joining, full-month leave accrual starts from the 1st of the following month (or the joining month itself if joining on the 1st). Each completed month adds 1.25 Privilege Leave (PL), 1 Sick Leave (SL), and 0.83 Casual Leave (CL). Approved leave days are deducted from earned balances.",
+          "Entitlement: 15 days per year (1.25 days per month)",
+          "Guidelines:",
         ],
         bullets: [
-          "3.1 Privilege Leave (PL): Earned at 1.25 days per completed month. Planned in advance with reporting manager approval; full-day or half-day.",
-          "3.2 Sick Leave (SL): Earned at 1 day per completed month for illness/medical recovery. Medical note may be required beyond 2 consecutive days.",
-          "3.3 Casual Leave (CL): Earned at 0.83 day per completed month for urgent personal needs, generally up to 2 consecutive days at a time.",
-          "3.9 Compensatory Off (CO): Sundays are Weekly Offs. Working on a Sunday (Present or Half-Day) earns 1 Comp Off leave.",
-        ],
-      },
-      {
-        heading: "3.4 Menstrual, Maternity & Paternity Leave",
-        bullets: [
-          "Menstrual & Maternity Leave: Maternity leave up to statutory norms (up to 26 weeks for first two children) with advance notice and medical documentation.",
-          "Paternity Leave: 5–10 working days for eligible employees upon birth or legal adoption of a child, subject to managerial and HR coordination.",
-        ],
-      },
-      {
-        heading: "3.6 National Holidays & 3.7 Festival Holidays",
-        bullets: [
-          "National Holidays: Republic Day (26 January), Labour Day (1 May), Independence Day (15 August), and Gandhi Jayanti (2 October) are paid holidays.",
-          "Festival Holidays: Observed as per the annual company holiday calendar.",
+          "Paid Leave must be planned and applied in advance through the prescribed leave management system or via email, and is subject to approval by the reporting manager.",
+          "Employees are encouraged to plan leave in consultation with their team to ensure smooth workflow and business continuity.",
+          "Paid Leave may be taken in full-day or half-day increments, as per company policy.",
+          "A minimum notice period of 3–7 days is recommended for planned leave exceeding 2 consecutive days.",
+          "Employees may carry forward unused Paid Leave to the next calendar year, subject to a maximum accumulation limit of 30.",
+          "Encashment of unused Paid Leave may be permitted at the time of separation or as per company policy.",
+          "Paid Leave can be clubbed with other leave types (such as sick leave), subject to managerial approval and business requirements.",
+          "Paid Leave during critical business periods (e.g., audits, peak season, project deadlines) may be restricted or deferred based on management discretion.",
+          "In case of emergency situations, employees must inform their reporting manager at the earliest, and regularize the leave subsequently.",
+          "Any unauthorized absence or leave taken without approval may be treated as Leave Without Pay (LWP) or may attract disciplinary action.",
         ],
       },
       {
-        heading: "3.8 Leave Without Pay (LWP) & Approval Rules",
+        heading: "3.2 Sick Leave",
+        paragraphs: [
+          "Entitlement: 12 days per year",
+          "Guidelines:",
+        ],
         bullets: [
-          "LWP applies when earned balances are exhausted or for unapproved/extended absence, subject to reporting manager and HR approval.",
-          "Proper work handover is required before proceeding on leave, and leave during notice periods may extend the notice period.",
+          "Sick Leave may be availed by employees in case of personal illness, injury, or medical conditions that prevent them from performing their duties.",
+          "Employees are required to inform their reporting manager at the earliest, preferably before the start of the workday, in case of sudden illness.",
+          "For planned medical procedures or known health conditions, employees are expected to apply for leave in advance wherever possible.",
+          "A medical certificate or doctor’s note may be required for sick leave exceeding 2 consecutive days, or as deemed necessary by the Company.",
+          "Sick Leave may be taken as a full day or half day, subject to approval and company policy.",
+          "Sick Leave is intended strictly for health-related reasons and should not be used for personal work or leisure purposes.",
+          "Sick Leave generally cannot be carried forward or encashed, unless otherwise specified by the Company.",
+          "Employees may be required to remain available for communication in case of extended absence, for work handover or critical updates, where feasible.",
+          "Misuse or false declaration of Sick Leave may lead to disciplinary action.",
+          "In cases of prolonged illness, employees may be required to provide additional medical documentation and may be eligible for extended leave or Leave Without Pay (LWP) as per company policy.",
+        ],
+      },
+      {
+        heading: "3.3 Casual Leave (Optional but Recommended)",
+        paragraphs: [
+          "Entitlement: 10 days per year",
+          "Guidelines:",
+        ],
+        bullets: [
+          "Casual Leave is intended for short-term, unforeseen, or urgent personal needs, such as personal work, emergencies, or family matters.",
+          "Employees are encouraged to apply for Casual Leave in advance wherever possible; however, in case of urgency, same-day intimation to the reporting manager is acceptable.",
+          "Casual Leave may be availed as a full day or half day, subject to approval and business requirements.",
+          "Typically, Casual Leave should not be taken for extended durations and may be restricted to 2 consecutive days at a time, unless approved otherwise.",
+          "Casual Leave generally cannot be carried forward to the next calendar year and will lapse if not utilized within the defined period.",
+          "Casual Leave cannot be encashed.",
+          "Casual Leave may be restricted during critical business periods or peak workload times, based on management discretion.",
+          "Employees must ensure proper work handover or task delegation before proceeding on leave.",
+          "Casual Leave may be clubbed with other leave types only with prior approval and subject to company policy.",
+          "Any misuse or frequent unplanned absence may be reviewed and may lead to disciplinary action if found inappropriate.",
+        ],
+      },
+      {
+        heading: "3.4 Maternity Leave",
+        paragraphs: [
+          "Entitlement: Up to 26 weeks (as per Indian law) for first two children, 12 weeks for subsequent children",
+          "Guidelines:",
+        ],
+        bullets: [
+          "Maternity Leave may be availed by eligible female employees in accordance with applicable laws and company policy.",
+          "Employees are required to inform their reporting manager and HR in advance, preferably at least 8 weeks prior to the expected date of delivery, along with relevant medical documentation.",
+          "Maternity Leave may be availed before and after childbirth, as per medical advice and within the total entitlement defined by the Company.",
+          "A medical certificate from a registered medical practitioner confirming the expected date of delivery must be submitted at the time of applying for leave.",
+          "Employees may also avail maternity leave in cases of adoption or surrogacy, subject to eligibility criteria and statutory provisions.",
+          "During maternity leave, employees will continue to receive salary and benefits as per applicable law and company policy.",
+          "Employees are expected to ensure proper work handover and transition planning before proceeding on leave.",
+          "The Company may provide flexible working arrangements, including work-from-home or reduced hours, post return to work, subject to role feasibility and business requirements.",
+          "In case of medical complications or extended recovery, additional leave may be granted based on medical advice and management approval, which may be adjusted against other leave balances or treated as Leave Without Pay.",
+          "The Company ensures that no employee shall face discrimination or disadvantage due to maternity leave, in line with applicable laws.",
+          "Employees are required to confirm their return-to-work date in advance and coordinate with HR for smooth reintegration.",
+        ],
+      },
+      {
+        heading: "3.5 Paternity Leave",
+        paragraphs: [
+          "Entitlement: 5–10 working days",
+          "Guidelines:",
+        ],
+        bullets: [
+          "Paternity Leave may be availed by eligible male employees upon the birth or legal adoption of a child, as per company policy.",
+          "Employees are required to inform their reporting manager and HR in advance, preferably at least 2–4 weeks prior to the expected date of childbirth or adoption.",
+          "Paternity Leave must be availed within the defined time window (typically within 30–60 days of childbirth/adoption), failing which the entitlement may lapse.",
+          "The leave may be taken in one continuous block or in parts, subject to managerial approval and business requirements.",
+          "Employees may be required to submit supporting documentation, such as a birth certificate, hospital record, or adoption papers.",
+          "Paternity Leave is intended to support employees in family care responsibilities and should be used for the intended purpose.",
+          "Employees are expected to ensure proper work handover and task transition before proceeding on leave.",
+          "Any extension beyond the entitled leave period may be considered based on available leave balance or treated as Leave Without Pay (LWP).",
+          "The Company may offer flexible working arrangements, such as work-from-home or flexible hours, upon return, subject to role feasibility.",
+          "Misuse of Paternity Leave or submission of false information may lead to disciplinary action.",
+        ],
+      },
+      {
+        heading: "3.6 National Holidays",
+        paragraphs: [
+          "Employees are entitled to mandatory national holidays:",
+        ],
+        bullets: [
+          "Republic Day (26 January)",
+          "Independence Day (15 August)",
+          "Gandhi Jayanti (2 October)",
+          "Labour Day (1 May)",
+          "These are paid holidays and applicable to all employees.",
+        ],
+      },
+      {
+        heading: "3.7 Festival Holidays",
+        paragraphs: [
+          "Entitlement: Festival holidays per year as per company holiday calendar which is published at the beginning of the year.",
+        ],
+      },
+      {
+        heading: "3.8 Leave Without Pay (LWP)",
+        paragraphs: ["Applicability & Guidelines:"],
+        bullets: [
+          "Leave Without Pay (LWP) may be availed when an employee has exhausted all eligible leave balances or in cases where leave does not fall under any defined category.",
+          "LWP is not an entitlement and is subject to prior approval from the reporting manager and HR, based on business requirements.",
+          "Employees are required to apply for LWP in advance, except in cases of genuine emergencies, where intimation must be provided at the earliest.",
+          "During LWP, the employee will not be entitled to salary or allowances for the period of absence.",
+          "LWP may have an impact on statutory benefits, including PF, ESIC, bonus, gratuity, and leave accrual, as per applicable laws and company policy.",
+          "Extended LWP may affect continuity of service, eligibility for benefits, and performance evaluation, depending on the duration and company guidelines.",
+          "Employees must ensure proper work handover and approvals before proceeding on LWP.",
+          "In cases of prolonged absence, the Company may require supporting documentation and may review continuation of employment on a case-by-case basis.",
+          "Unauthorized absence without approval may be treated as LWP and/or misconduct, and may lead to disciplinary action.",
+          "The Company reserves the right to approve, reject, or limit LWP requests based on operational requirements.",
+        ],
+      },
+      {
+        heading: "3.9 Compensatory Off (CO)",
+      },
+      {
+        heading: [
+          "3.9.1 Employees will be eligible for Comp Off if:",
+        ],
+        bullets: [
+          "Work is performed on a weekly off or public holiday with prior approval from the Reporting Manager",
+          "Attendance/work is verifiable through system records (login, attendance, task completion, etc.)",
+          "Work is not part of regular shift or planned roster (especially for BPO/shift roles)",
+        ],
+      },
+      {
+        heading: "3.9.2 Guidelines",
+        bullets: [
+          "Prior approval from the Reporting Manager is mandatory",
+          "Comp Off must be applied for and approved in the HR system/email",
+          "Comp Off cannot be clubbed with more than 2 consecutive leave days (as per company policy)",
+          "Comp Off cannot be encashed and cannot be carried forward",
+          "Employees must ensure proper handover before availing Comp Off",
+        ],
+      },
+      {
+        heading: "3.9.3 Validity & Utilization",
+        bullets: [
+          "Comp Off must be utilized within 60 days from the date it is earned",
+          "Unused Comp Off beyond the validity period will lapse automatically",
+          "Approval of Comp Off leave is subject to business requirements",
+        ],
+      },
+      {
+        heading: "3.9.4 Comp Off is not applicable for:",
+        bullets: [
+          "Employees on shift/roster where weekly offs are rotated",
+          "Work done without prior approval",
+          "Partial day work (unless policy allows half-day CO)",
+        ],
+      },
+      {
+        heading: "4. Leave Application Process",
+        bullets: [
+          "Apply leave via HRMS or email to reporting manager",
+          "Obtain reporting manager approval and forward the same to HR team for record keeping",
+          "Inform team for work handover",
+          "Emergency leave must be informed within the same day",
+        ],
+      },
+      {
+        heading: "5. Leave Approval Matrix (Leave Type — Approval Authority)",
+        bullets: [
+          "Planned Leave, Casual Leave — Reporting Manager",
+          "Sick Leave (extended) — Reporting Manager + HR",
+          "Maternity / Paternity Leave — HR + Management",
+          "LWP — HR + Management",
+        ],
+      },
+      {
+        heading: "6. Leave Clubbing Rules",
+        bullets: [
+          "Sick leave can be clubbed with earned leave",
+          "Casual leave cannot be clubbed beyond defined limits",
+          "Maternity leave cannot be combined with other leave types without approval",
+          "Employees are advised not to apply for leave in a manner that creates a sandwich leave situation. Any such leave pattern will result in intervening weekly offs/holidays being counted as leave.",
+          "Relaxation of this rule will be granted only in case of medical emergencies, supported by appropriate medical proof and approved by HR/management.",
+        ],
+      },
+      {
+        heading: "7. Leave During Notice Period",
+        bullets: [
+          "Leave during notice period is discouraged",
+          "Any leave taken may extend the notice period",
+          "Subject to management approval",
+        ],
+      },
+      {
+        heading: "8. Public Holiday Falling During Leave",
+        paragraphs: [
+          "If a public holiday falls during approved leave, it will not be counted as leave.",
+        ],
+      },
+      {
+        heading: "9. Misuse of Leave Policy",
+        paragraphs: [
+          "Any misuse or false claim may lead to disciplinary action.",
+        ],
+      },
+      {
+        heading: "10. Exceptions & Special Cases",
+        bullets: [
+          "Critical business roles may have restricted leave during peak periods",
+          "Management may approve exceptions on a case-to-case basis",
+          "Medical emergencies will be treated with flexibility, submission of medical documents are mandatory to enable such flexibility.",
+        ],
+      },
+      {
+        heading: "11. Policy Review",
+        paragraphs: [
+          "The company reserves the right to modify this policy based on business needs or statutory changes.",
         ],
       },
     ],
   },
   {
     id: "separation-exit",
-    title: "Separation & Exit Policy — Indiiserve",
+    title: "Separation & Exit Policy",
     badge: "30-Day Notice & F&F",
     cardBg:
       "from-amber-500 to-orange-600 text-white border-amber-600 shadow-md shadow-amber-500/20",
@@ -363,31 +562,228 @@ const HR_HANDBOOK_DOCS = [
     dotColor: "bg-amber-500",
     sections: [
       {
-        heading: "1. Purpose & 2. Scope",
+        heading: "1. Purpose",
         paragraphs: [
-          "Defines a structured, compliant exit process across all roles and employment types to protect company interests and ensure smooth knowledge transfer.",
+          "This policy defines a structured exit process for employees. It ensures smooth transition, compliance, and protection of company interests.",
         ],
       },
       {
-        heading: "3. Types of Separation",
-        bullets: [
-          "Resignation: Formal notice submitted to the Reporting Manager with HR in copy, specifying last working day and serving the mandatory 30-day notice period.",
-          "Termination: Initiated for performance, policy/ZTP violations, absconding (3+ consecutive unexplained working days), or restructuring following fair documentation.",
-          "Retirement, Absconding & Medical/Compassionate Cases: Handled in accordance with company policy and statutory guidelines.",
+        heading: "2. Scope",
+        paragraphs: [
+          "Applicable to all employees across roles and employment types. It covers all forms of separation.",
         ],
       },
       {
-        heading: "6. Exit Clearance & 7. Full & Final Settlement",
+        heading: "3. Types of Separation — 3.1 Resignation",
+        paragraphs: [
+          "Separation can occur in different forms based on circumstances. Each type follows a defined process.",
+          "Employees are required to submit a formal resignation via email or official HR system incase they do not wish to continue due to better opportunities or personal reasons.",
+          "The resignation must be addressed to the Reporting Manager with HR in copy.",
+          "The email should clearly mention:",
+        ],
         bullets: [
-          "Complete Knowledge Transfer (KT) and obtain clearance from IT, HR & Admin, Finance, and the Reporting Manager.",
-          "Full & Final (F&F) settlement accounts for earned dues, applicable leave encashment, and any notice shortfall, asset, or advance recoveries.",
+          "Last working day (as per notice period)",
+          "Serving of 30 days notice period is mandatory",
+          "Reason for resignation (optional but recommended)",
+        ],
+      },
+      {
+        heading: "3.2 Termination",
+        paragraphs: [
+          "Termination of employment Initiated by the organization due to performance, conduct, or business requirements.",
+        ],
+      },
+      {
+        heading: "3.2.1 Performance-Based Termination",
+        paragraphs:[
+          "Applicable when:"
+        ],
+        bullets: [
+          "Continuous underperformance despite feedback and support",
+          "Failure to meet KPIs over a defined period",
+          "No improvement during Performance Improvement Plan (PIP)",
+        ],
+      },
+      {
+        heading: "3.2.2 Misconduct / Disciplinary Termination",
+        paragraphs:[
+          "Includes:"
+        ],
+        bullets: [
+          "Violation of company policies",
+          "Insubordination",
+          "Harassment or inappropriate behavior",
+          "Fraud, theft, or ethical misconduct",
+        ],
+      },
+      {
+        heading: "3.2.3 Zero Tolerance Policy (ZTP) Violations",
+        paragraphs:[
+          "Immediate termination may apply in cases of:"
+        ],
+        bullets: [
+          "Data security breaches of company policies",
+          "Financial fraud or misrepresentation",
+          "Severe compliance violations or inappropriate behavior",
+          "Abusive behavior on calls (for BPO roles)",
+        ],
+      },
+      {
+        heading: "3.2.4 Absconding / Job Abandonment",
+        paragraphs:[
+          "Applicable when:"
+        ],
+        bullets: [
+          "Employee is absent without notice for [3] consecutive working days",
+          "No response to official communication",
+          "Formal notices remain unanswered",
+        ],
+      },
+      {
+        heading: "3.2.5 Redundancy / Business Restructuring",
+        paragraphs:[
+          "Applicable when:"
+        ],
+        bullets: [
+          "Role becomes redundant",
+          "Organizational restructuring",
+          "Cost optimization or business closure",
+        ],
+      },
+      {
+        heading: "3.2.6 Probation Termination",
+        bullets: [
+          "Services may be discontinued during probation with shorter notice or immediate effect, as per contract",
+        ],
+      },
+      {
+        heading: "Termination Process",
+        bullets: [
+          "The reporting manager or supervisor should keep proper documentation of performance, warnings, or misconduct and ensure to follow principles of fairness and natural justice",
+          "Capture issues like (performance/misconduct/absence) and Maintain records: warnings, emails, PIP, call audits, etc.",
+          "HR should provide employee an opportunity to respond (except in severe ZTP cases)",
+          "All parties should maintain confidentiality throughout the process",
+          "Termination process can be initiated once required approvals are obtained (HR + Management)",
+        ],
+      },
+      {
+        heading: "3.3 Retirement",
+        paragraphs: [
+          "Separation upon reaching retirement age of 58, as defined in the employment contract or company policy.",
+          "Employees will automatically retire upon reaching the defined retirement age unless otherwise extended by the organization.",
+        ],
+      },
+      {
+        heading: "3.4 Absconding",
+        paragraphs: [
+          "An employee will be considered absconding / job abandonment if:",
+        ],
+        bullets: [
+          "Absent from work for 3 consecutive working days without informing the Reporting Manager",
+          "No response to calls, emails, or official communication",
+          "Failure to report to duty even after formal notices",
+          "Employees are expected to inform their manager/HR in case of absence",
+          "Any unplanned absence must be communicated within 24 hours",
+          "Continuous absence without communication will be treated as misconduct",
+        ],
+      },
+      {
+        heading: "3.5 Death/Medical",
+        paragraphs: [
+          "Handled with sensitivity and compliance. Support is extended to the employee or family.",
+        ],
+      },
+      {
+        heading: "4. Resignation Process",
+        paragraphs: [
+          "Employees must submit their resignation formally. Approval, notice period, and handover must be completed.",
+        ],
+      },
+      {
+        heading: "5. Notice Period",
+        paragraphs: [
+          "Employees must serve the entire notice period. Shortfall may result in recovery unless waived. The standard notice period is 30 days, as per the employment agreement for full time employees.",
+        ],
+        bullets: [
+          "Employees are expected to serve the full notice period unless waived by management.",
+          "Any request for early release must be approved by the Reporting Manager and HR.",
+        ],
+      },
+      {
+        heading: "6. Exit Clearance",
+      },
+      {
+        heading: [
+          "6.1 Resignation Acceptance:",
+        ],
+        bullets:[
+          "HR will formally acknowledge and accept the resignation. ",
+          "The last working day (LWD) will be confirmed.",
+        ],
+      },
+      {
+        heading: [
+          "6.2 Knowledge Transfer (KT)",
+        ],
+        paragraphs:[
+          "Employees must complete proper handover of duties, including: ",
+        ],
+        bullets:[
+          "Work status reports",
+          "Client communication updates",
+          "System/process documentation",
+        ],
+      },
+      {
+        heading: [
+          "6.3 Clearance Process",
+        ],
+        paragraphs:[
+          "Employees must return assets and complete formalities. Clearance ensures smooth exit. Employees must obtain clearance from:",
+        ],
+        bullets:[
+          "IT (assets, email access)",
+          "HR & Admin (ID cards, office assets)",
+          "Finance (dues, advances)",
+          "Reporting Manager (handover completion)",
+        ],
+      },
+      {
+        heading: "7. Full & Final Settlement",
+        paragraphs: [
+          "All dues are settled after clearance. This includes salary and applicable benefits. FnF settlement will be processed within [45-60 days] from the last working day.",
+          "It includes:",
+        ],
+        bullets: [
+          "Salary up to last working day",
+          "Leave encashment (if applicable)",
+          "Incentives/bonuses (as per policy eligibility)",
+          "Deductions (if any): Notice shortfall, Asset recovery, Loans/advances",
+        ],
+      },
+      {
+        heading: "8. Exit Interview",
+        paragraphs: [
+          "Feedback is collected to improve processes. It helps enhance employee experience.",
+        ],
+      },
+      {
+        heading: "9. Exceptions",
+        paragraphs: [
+          "Special cases may be considered with approval from the HR head and Business head.",
+        ],
+      },
+      {
+        heading: "10. Policy Review",
+        paragraphs: [
+          "Policy is reviewed periodically. Updates are communicated to all employees.",
         ],
       },
     ],
   },
   {
     id: "payroll-policy",
-    title: "Payroll Policy — Indiiserve",
+    title: "Payroll Policy",
     badge: "Monthly Cycle",
     cardBg:
       "from-emerald-600 to-teal-600 text-white border-emerald-700 shadow-md shadow-emerald-500/20",
@@ -399,23 +795,67 @@ const HR_HANDBOOK_DOCS = [
     dotColor: "bg-emerald-500",
     sections: [
       {
-        heading: "1. Purpose & 2. Scope",
+        heading: "1. Purpose",
         paragraphs: [
-          "Establishes transparent, compliant monthly payroll governance for permanent, probationary, contractual, and eligible intern staff.",
+          "This document establishes the standard procedures and policies governing payroll processing, employee reimbursements, incentives, and business travel expenses to ensure transparency, compliance, and operational efficiency.",
         ],
       },
       {
-        heading: "3. Payroll Cycle & Components",
+        heading: "2. Scope",
+        paragraphs: ["This policy applies to:"],
         bullets: [
-          "Monthly Payroll Cycle: Processed every month and credited to employee bank accounts on or before the 10th working day of the month.",
-          "Earnings: Basic Salary, HRA, Special Allowance, Conveyance Allowance, approved incentives/variable pay, arrears, and approved reimbursements.",
-          "Deductions: PF, ESIC, Professional Tax (where applicable), TDS, Leave Without Pay (LWP), and authorized recoveries.",
+          "Permanent Employees",
+          "Probationary Employees",
+          "Contractual Staff",
+          "Interns (where applicable)",
         ],
       },
       {
-        heading: "Confidentiality & Policy Amendment",
+        heading: "3. Payroll Policy — 3.1 Payroll Cycle",
+        bullets: [
+          "Payroll shall be processed monthly.",
+          "Salary will be credited to employees' bank accounts on or before 10th working day of the month.",
+        ],
+      },
+      {
+        heading: "3.2 Payrolll Components",
         paragraphs: [
-          "Compensation and payroll records are strictly confidential. The Company may update this policy as business or statutory requirements evolve.",
+          "Payroll may include the following components:",
+        ],
+      },
+      {
+        heading: "Earnings:",
+        bullets: [
+          "Basic Salary",
+          "House Rent Allowance (HRA)",
+          "Special Allowance",
+          "Conveyance Allowance",
+          "Incentives / Variable Pay",
+          "Arrears (if applicable)",
+          "Approved reimbursements",
+        ],
+      },
+      {
+        heading: "Deductions:",
+        bullets: [  
+          "Provident Fund (PF)",
+          "Employee State Insurance (ESI)",
+          "Professional Tax (if applicable)",
+          "Income Tax / TDS",
+          "Leave Without Pay (LWP)",
+          "Other authorized deductions",
+        ],
+      },
+      {
+        heading: "Confidentiality",
+        paragraphs: [
+          "Payroll information, salary details, and employee compensation data are strictly confidential and must not be disclosed to unauthorized personnel.",
+        ],
+      },
+      {
+        heading: "Policy Amendment",
+        paragraphs: [
+          "The Company reserves the right to modify or update this policy at any time based on business requirements or statutory changes.",
         ],
       },
     ],
@@ -483,11 +923,6 @@ function countBillableLeaveDays(startDate, endDate, isHalfDay, leaveType) {
   return leaveType === "LWP" ? dates.length : billable.length;
 }
 
-/**
- * Returns the first month index (year * 12 + month) from which full-month accrual counts.
- * If joining on the 1st of a month, that month counts; otherwise next month's 1st.
- * Example: joining 2026-11-28 -> first accrual month is Dec 2026 (2026 * 12 + 11).
- */
 function getFirstAccrualMonthIndex(joiningDateStr) {
   const iso = normalizeIsoDate(joiningDateStr, TODAY_ISO);
   const join = new Date(`${iso}T00:00:00`);
@@ -495,13 +930,6 @@ function getFirstAccrualMonthIndex(joiningDateStr) {
   return join.getFullYear() * 12 + join.getMonth() + (join.getDate() === 1 ? 0 : 1);
 }
 
-/**
- * Counts completed accrual months through `referenceDateStr`.
- * A month with index `mIdx` is counted only once `referenceDateStr` reaches that month
- * (and if `referenceDateStr` is in the same month as `mIdx`, it counts once that month starts).
- * For example, on 2026-11-28, a new employee joined today has startMonthIndex = Dec 2026 (24323),
- * currentMonthIndex = Nov 2026 (24322) -> returns 0 earned months until December.
- */
 function getCompletedAccrualMonths(joiningDateStr, referenceDateStr = TODAY_ISO) {
   const refIso = normalizeIsoDate(referenceDateStr, TODAY_ISO);
   const ref = new Date(`${refIso}T00:00:00`);
@@ -514,9 +942,6 @@ function getCompletedAccrualMonths(joiningDateStr, referenceDateStr = TODAY_ISO)
   return currentMonthIndex - startMonthIndex + 1;
 }
 
-/**
- * Builds month-by-month breakdown rows from the first accrual month through `referenceDateStr`.
- */
 function buildMonthlyAccrualSchedule(joiningDateStr, referenceDateStr = TODAY_ISO) {
   const refIso = normalizeIsoDate(referenceDateStr, TODAY_ISO);
   const ref = new Date(`${refIso}T00:00:00`);
@@ -711,11 +1136,11 @@ function buildSeedData() {
 }
 
 function mapEmployeeRow(row) {
-  // Prefer explicit joining_date; if absent on a newly created employee, use created_at date rather than 2026-01-01
-  const derivedJoin = row.joining_date
-    ? normalizeIsoDate(row.joining_date, TODAY_ISO)
+  const rawJoin = row.joining_date ?? row.joiningDate ?? null;
+  const derivedJoin = rawJoin
+    ? normalizeIsoDate(String(rawJoin), TODAY_ISO)
     : row.created_at
-    ? normalizeIsoDate(row.created_at, TODAY_ISO)
+    ? normalizeIsoDate(String(row.created_at), TODAY_ISO)
     : TODAY_ISO;
 
   return {
@@ -903,7 +1328,6 @@ export default function App() {
     setActivePage("PORTAL");
   }, []);
 
-  // Keep newEmpForm.teamLeaderId aligned with available team leaders
   useEffect(() => {
     if (data.teamLeaders.length > 0) {
       const stillExists = data.teamLeaders.some(
@@ -918,7 +1342,6 @@ export default function App() {
     }
   }, [data.teamLeaders, newEmpForm.teamLeaderId]);
 
-  // Persist active authenticated session & UI view across page reloads
   useEffect(() => {
     if (!authUser) {
       localStorage.removeItem(SESSION_STORAGE_KEY);
@@ -956,7 +1379,6 @@ export default function App() {
     inspectedEmpId,
   ]);
 
-  // Periodically check session expiration
   useEffect(() => {
     if (!authUser || !sessionExpiresAt) return;
     const timer = setInterval(() => {
@@ -1094,7 +1516,6 @@ export default function App() {
     fetchAllFromSupabase();
   }, [fetchAllFromSupabase]);
 
-  // Reference date reflects month end when browsing future months, else today's date
   const accrualReferenceDate = useMemo(() => {
     const lastDayOfViewedMonth = new Date(calYear, calMonth + 1, 0);
     const viewedEndStr = `${calYear}-${String(calMonth + 1).padStart(2, "0")}-${String(
@@ -1103,7 +1524,6 @@ export default function App() {
     return viewedEndStr > TODAY_ISO ? viewedEndStr : TODAY_ISO;
   }, [calYear, calMonth]);
 
-  // Compute earned leave balances dynamically for every employee
   const employeesWithEarnedLeaves = useMemo(() => {
     return data.employees.map((emp) => {
       const earned = computeEarnedLeaveBalances(
@@ -1199,7 +1619,6 @@ export default function App() {
     showToast("Logged out securely.");
   };
 
-  // Admin: Start editing a Team Leader
   const startEditLeader = (leader) => {
     setEditingLeaderId(leader.id);
     setEditLeaderForm({
@@ -1210,7 +1629,6 @@ export default function App() {
     });
   };
 
-  // Admin: Save updated Team Leader details to Supabase
   const handleSaveLeaderEdit = async (e, leaderId) => {
     e.preventDefault();
     const trimmedName = editLeaderForm.name.trim();
@@ -1257,7 +1675,6 @@ export default function App() {
     showToast(`Updated ${trimmedName} (${trimmedCode}).`);
   };
 
-  // Admin: Add a new Team Leader to Supabase
   const handleAddLeader = async (e) => {
     e.preventDefault();
     const trimmedName = newLeaderForm.name.trim();
@@ -1302,7 +1719,6 @@ export default function App() {
     showToast(`Added Team Leader ${createdLeader.name} (${createdLeader.code}).`);
   };
 
-  // Admin: Remove a Team Leader from Supabase
   const handleRemoveLeader = async (leaderId, leaderName) => {
     if (data.teamLeaders.length <= 1) {
       showToast("At least one Team Leader must remain.", "error");
@@ -1340,7 +1756,6 @@ export default function App() {
     showToast(`Removed Team Leader ${leaderName}.`);
   };
 
-  // Add Employee to Supabase safely (validates foreign key + schema fallback)
   const handleAddEmployee = async (e) => {
     e.preventDefault();
     const trimmedName = newEmpForm.name.trim();
@@ -1383,13 +1798,14 @@ export default function App() {
       },
     };
 
+    let usedFallbackWithoutJoinCol = false;
     let { data: insertedRows, error } = await supabase
       .from("employees")
       .insert(toEmployeeDbRow(createdEmp, validLeaderId, true))
       .select();
 
-    // Retry without joining_date if that column doesn't exist in the user's Supabase table
-    if (error && error.message?.includes("joining_date")) {
+    if (error && /joining_date|column/i.test(error.message || "")) {
+      usedFallbackWithoutJoinCol = true;
       const retry = await supabase
         .from("employees")
         .insert(toEmployeeDbRow(createdEmp, validLeaderId, false))
@@ -1405,7 +1821,12 @@ export default function App() {
 
     const persistedEmp =
       insertedRows && insertedRows[0]
-        ? { ...mapEmployeeRow(insertedRows[0]), joiningDate }
+        ? {
+            ...mapEmployeeRow(insertedRows[0]),
+            joiningDate: insertedRows[0].joining_date
+              ? normalizeIsoDate(String(insertedRows[0].joining_date), joiningDate)
+              : joiningDate,
+          }
         : createdEmp;
 
     setData((prev) => ({
@@ -1422,12 +1843,20 @@ export default function App() {
       joiningDate: TODAY_ISO,
       CO: 0,
     });
-    showToast(
-      `Added ${persistedEmp.name} (${persistedEmp.empCode}) — accrual starts Dec 2026.`
-    );
+
+    if (usedFallbackWithoutJoinCol) {
+      showToast(
+        "Added employee, but add column joining_date in Supabase so it survives page refresh.",
+        "error"
+      );
+    } else {
+      const earnedNow = getCompletedAccrualMonths(joiningDate, TODAY_ISO);
+      showToast(
+        `Added ${persistedEmp.name} (${persistedEmp.empCode}) — ${earnedNow} earned mo through Nov 2026.`
+      );
+    }
   };
 
-  // Remove Employee from Supabase
   const handleRemoveEmployee = async (empId, empName) => {
     if (data.employees.length <= 1) {
       showToast("At least one employee must remain in the system.", "error");
@@ -1499,7 +1928,6 @@ export default function App() {
     [employeesWithEarnedLeaves, activeEmployeeId]
   );
 
-  // Month-by-month accrual schedule for currentEmployee (extending through at least Feb 2027)
   const accrualScheduleRows = useMemo(() => {
     if (!currentEmployee) return [];
     const previewRef =
@@ -1642,7 +2070,6 @@ export default function App() {
     setStatusFilter("ALL");
   };
 
-  // Handbook quick-jump handler: switches doc if needed, sets filter/highlight, and scrolls to matching section
   const handleHandbookQuickJump = (jumpItem) => {
     setSelectedHandbookId(jumpItem.docId);
     setHandbookQuery(jumpItem.keyword);
@@ -1670,7 +2097,6 @@ export default function App() {
     });
   };
 
-  // Submit leave request to Supabase
   const handleSubmitLeave = async (e) => {
     e.preventDefault();
     if (isReadOnlyEmployeeInspection) {
@@ -1743,7 +2169,6 @@ export default function App() {
     );
   };
 
-  // Mark attendance in Supabase (+1 Comp Off if marking Present or Half-Day on a Sunday)
   const handleMarkAttendance = async (empId, status) => {
     if (getHolidayName(rosterDate)) {
       showToast(
@@ -1827,7 +2252,6 @@ export default function App() {
     }
   };
 
-  // Unmark a single employee's attendance on rosterDate in Supabase
   const handleUnmarkAttendance = async (empId, empName) => {
     const key = `${empId}_${rosterDate}`;
     const existing = data.attendance[key];
@@ -1878,7 +2302,6 @@ export default function App() {
     showToast(`Unmarked attendance for ${empName} on ${rosterDate}.`);
   };
 
-  // Clear all attendance marks for the currently selected Sunday in Supabase
   const handleClearSundayMarks = async () => {
     if (!isSundayDate(rosterDate)) return;
 
@@ -1944,7 +2367,6 @@ export default function App() {
     });
   };
 
-  // Bulk mark unmarked employees Present in Supabase
   const handleBulkMarkPresent = async () => {
     if (getHolidayName(rosterDate)) {
       showToast(
@@ -2034,7 +2456,6 @@ export default function App() {
     );
   };
 
-  // Approve/Reject leave request and deduct from earned leave balance in Supabase
   const handleLeaveDecision = async (reqId, decision) => {
     const reviewerId = loggedInLeader?.id || loggedInAdmin?.id || "tl-1";
     const target = data.leaveRequests.find((r) => r.id === reqId);
@@ -2405,7 +2826,6 @@ export default function App() {
     }
   };
 
-  // Reusable Add/Remove Employees Section
   const renderManageEmployeesSection = () => (
     <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
       <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs lg:col-span-5">
@@ -2609,7 +3029,6 @@ export default function App() {
     </div>
   );
 
-  // Reusable Attendance & Leave Approval Section
   const renderAttendanceAndLeavesSection = () => {
     const hasActiveFilter =
       searchQuery.trim().length > 0 || statusFilter !== "ALL";
@@ -2754,7 +3173,6 @@ export default function App() {
               </select>
             </div>
 
-            {/* Active Search & Filter Reset Pill Bar */}
             {hasActiveFilter && (
               <div className="mb-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-indigo-100 bg-indigo-50/60 px-3 py-2 text-xs">
                 <div className="flex flex-wrap items-center gap-1.5">
@@ -2987,7 +3405,6 @@ export default function App() {
     );
   };
 
-  // ==================== LOADING SCREEN ====================
   if (loadingDb) {
     return (
       <div className="flex min-h-screen items-center justify-center bg-slate-50 px-4">
@@ -2999,7 +3416,6 @@ export default function App() {
     );
   }
 
-  // ==================== LOGIN SCREEN ====================
   if (!authUser) {
     return (
       <div className="flex min-h-screen items-center justify-center bg-gradient-to-br from-slate-100 via-indigo-50/40 to-slate-100 px-4 py-10">
@@ -3126,7 +3542,6 @@ export default function App() {
     );
   }
 
-  // ==================== AUTHENTICATED PORTAL ====================
   const signedInLabel = isAdminUser
     ? `${loggedInAdmin?.name} (${loggedInAdmin?.code} • Admin)`
     : isLeaderUser
@@ -3168,7 +3583,6 @@ export default function App() {
         </div>
       )}
 
-      {/* Top Navigation Bar */}
       <header className="sticky top-0 z-30 border-b border-slate-200/90 bg-white/95 backdrop-blur-xs">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
           <div className="flex items-center gap-3">
@@ -3267,7 +3681,6 @@ export default function App() {
 
       <main className="mx-auto max-w-7xl px-4 py-6 sm:px-6">
         {activePage === "HANDBOOK" ? (
-          /* ==================== COLORFUL PROFESSIONAL HR HANDBOOK PAGE ==================== */
           <div className="space-y-6">
             <div className="overflow-hidden rounded-2xl border border-indigo-200/80 bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 px-6 py-6 text-white shadow-md">
               <div className="flex flex-wrap items-center justify-between gap-4">
@@ -3287,7 +3700,6 @@ export default function App() {
               </div>
             </div>
 
-            {/* Handbook Search & Quick Jump Pills */}
             <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <div className="relative flex-1 min-w-[220px]">
@@ -3310,9 +3722,7 @@ export default function App() {
                     </button>
                   )}
                 </div>
-                <div className="text-[11px] text-slate-500">
-                  Quick jump:
-                </div>
+                <div className="text-[11px] text-slate-500">Quick jump:</div>
               </div>
 
               <div className="flex flex-wrap items-center gap-1.5">
@@ -3432,7 +3842,6 @@ export default function App() {
             </article>
           </div>
         ) : effectiveView === "ADMIN" ? (
-          /* ADMIN VIEW */
           <div className="space-y-6">
             <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white px-5 py-3 shadow-xs">
               <div className="flex flex-wrap items-center gap-2">
@@ -3737,7 +4146,6 @@ export default function App() {
             {adminTab === "EMPLOYEES" && renderManageEmployeesSection()}
           </div>
         ) : effectiveView === "EMPLOYEE" && currentEmployee ? (
-          /* EMPLOYEE VIEW (or Read-Only Leader Inspection) */
           <div className="space-y-6">
             {isReadOnlyEmployeeInspection && (
               <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-indigo-200 bg-indigo-50/90 px-4 py-3 text-xs text-indigo-900">
@@ -3837,7 +4245,6 @@ export default function App() {
                     </div>
                   </div>
 
-                  {/* Month-by-Month Accrual Breakdown Drawer / Table */}
                   {showAccrualDrawer && (
                     <div className="mt-4 rounded-xl border border-indigo-200 bg-indigo-50/40 p-4">
                       <div className="mb-2.5 flex items-center justify-between gap-2">
@@ -4312,7 +4719,6 @@ export default function App() {
             </div>
           </div>
         ) : (
-          /* TEAM LEADER VIEW */
           <div className="space-y-6">
             <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white px-5 py-3 shadow-xs">
               <div className="flex items-center gap-2">
