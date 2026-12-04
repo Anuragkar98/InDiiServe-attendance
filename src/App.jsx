@@ -824,7 +824,7 @@ const HR_HANDBOOK_DOCS = [
         ],
       },
       {
-        heading: "Earnings:",
+        heading: "3.2.1 Earnings:",
         bullets: [
           "Basic Salary",
           "House Rent Allowance (HRA)",
@@ -836,7 +836,7 @@ const HR_HANDBOOK_DOCS = [
         ],
       },
       {
-        heading: "Deductions:",
+        heading: "3.2.2 Deductions:",
         bullets: [  
           "Provident Fund (PF)",
           "Employee State Insurance (ESI)",
